@@ -130,20 +130,7 @@ Watch2gether is an IoT system designed to mitigate loneliness and promote health
 
 
 
-## **8. Reflection and Future Work**
 
-### Learnings:
-This project provided hands-on experience with:
-- IoT systems and sensor integration.
-- MQTT communication.
-- Real-time data visualization.
-
-### Future Enhancements:
-- Adding more sensors (e.g., GPS).
-- Developing a mobile app for easier access.
-- Improving the synchronization and notification system.
-
----
 
 ## **9. Resources**
 
